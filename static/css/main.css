@@ -224,6 +224,55 @@ section:target .container > h2::before {
     max-width: 60ch;
     color: var(--ink-soft);
 }
+/* ---------- Contact (hero) ---------- */
+#avatar-contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem 1.6rem;
+    margin-top: 1.75rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--ink);
+    font-family: var(--mono);
+    font-size: .82rem;
+}
+
+#avatar-contact a,
+#avatar-contact .contact-static {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+#avatar-contact .fa {
+    width: 1.8rem;
+    height: 1.8rem;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--ink);
+    font-size: .9rem;
+    transition: background-color .25s, color .25s;
+}
+
+#avatar-contact a span {
+    background: linear-gradient(var(--clash), var(--clash)) no-repeat left 85% / 0% .45em;
+    transition: background-size .35s var(--ease);
+}
+
+#avatar-contact a:hover span,
+#avatar-contact a:focus-visible span { background-size: 100% .45em; }
+
+#avatar-contact a:hover .fa,
+#avatar-contact a:focus-visible .fa {
+    background: var(--ink);
+    color: var(--clash);
+}
+
+#avatar-contact a:focus-visible { outline: none; }
+
+#avatar-contact .contact-static { color: var(--ink-soft); }
+
+
+#avatar-contact .contact-cv .fa { border-width: 0 1px 0 0; }
 
 /* ---------- Blog posts (CV entries) ---------- */
 #posts { border-bottom: 1px solid var(--ink); }
