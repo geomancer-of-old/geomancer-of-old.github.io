@@ -5,15 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Khahliso Kgodumo | Penetration Tester</title>
     <link rel="stylesheet" href="static/css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 </head>
 <body>
     <header>
         <div class="container">
-            <h1 id="title">syscallsamurai</h1>
+            <h1 id="title">khahliso</h1>
             <nav id="navigation">
                 <ul id="nav-bar">
                     <li class="nav-item"><a href="#" class="nav-item-link">Home</a></li>
                     <li class="nav-item"><a href="#" class="nav-item-link">Blog</a></li>
+                    <li class="nav-item"><a href="#" class="nav-item-link">Projects</a></li>
                 </ul>
             </nav>
         </div>
@@ -23,17 +25,17 @@
             <div class="container">
                 <div id="avatar">
                     <div id="avatar-image">
-                        <img src="static/img/me.png" alt="Image of myself">
+                        <img src="static/img/profile.png" alt="Image of myself">
                     </div>
                     <div id="avatar-headline">
                         <h2>Khahliso Kgodumo</h2>
                         <div id="avatar-titles">
-                            <span>Penetration Tester</span>
+                            <span>Aspiring Security Analyst</span>
                             <span>Cybersecurity Instructor</span>
                             <span>BSc Computer Science</span>
                         </div>
                         <div id="avatar-bio">
-                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum culpa eum atque maxime libero dicta, perspiciatis nihil fugiat quisquam vitae officiis iusto repellendus dolores quia dignissimos voluptas, necessitatibus pariatur nemo!</p>
+                            <p>A sword is only as good as the hours spent sharpening it. Mine are spent in labs, code and write-ups. I'm a penetration tester and cybersecurity instructor who believes skill is earned through practice, not titles.</p>
                         </div>
                     </div>
                 </div>
@@ -44,56 +46,118 @@
             <div class="container">
                 <h2>Blog Posts</h2>
                 <div id="posts">
-                    <article class="post">
-                        <p class="post-meta">26 Nov 2026 · 5 min read</p>
-                        <h3 class="post-title"><a href="https://medium.com/@syscallsamurai/tryhackme-jackpot-write-up-dfb7ae596aff" target="_blank">ATM Jackpotting (TryHackMe Room)</a></h3>
-                        <div class="post-tags">
-                            <span class="tag">tryhackme</span>
-                            <span class="tag">atm jackpotting</span>
-                            <span class="tag">python</span>
-                            <span class="tag">pentest</span>
-                        </div>
-                        <p class="post-desc">How I dispensed cash from an ATM with nothing but a netcat connection, a custom script, and a forgotten port.</p>
-                    </article>
+                    <a class="post-link link" href="#">
+                        <article class="post">
+                            <p class="post-meta">26 Nov 2026 · 5 min read</p>
+                            <h3 class="post-title"><a href="https://medium.com/@syscallsamurai/tryhackme-jackpot-write-up-dfb7ae596aff" target="_blank">ATM Jackpotting (TryHackMe Room)</a></h3>
+                            <div class="post-tags tags">
+                                <span class="tag">tryhackme</span>
+                                <span class="tag">atm jackpotting</span>
+                                <span class="tag">python</span>
+                                <span class="tag">pentest</span>
+                            </div>
+                            <p class="post-desc">How I dispensed cash from an ATM with nothing but a netcat connection, a custom script, and a forgotten port.</p>
+                        </article>
+                    </a>
+                    
+                    <a href="#" class="post-link link">
+                        <article class="post">
+                            <p class="post-meta">18 Nov 2026 · 8 min read</p>
+                            <h3 class="post-title"><a href="#">Rooting Metasploitable 2 to UID 0</a></h3>
+                            <div class="post-tags tags">
+                                <span class="tag">pentest</span>
+                                <span class="tag">metasploit</span>
+                                <span class="tag">linux</span>
+                            </div>
+                            <p class="post-desc">A full walkthrough of enumerating, exploiting, and escalating privileges on Metasploitable 2 — from the first Nmap scan to a root shell.</p>
+                        </article>
+                    </a>
+                    
+ 
+                    <a href="#" class="post-link link">
+                        <article class="post">
+                            <p class="post-meta">02 Nov 2026 · 6 min read</p>
+                            <h3 class="post-title"><a href="#">Writing a Custom WordPress Reverse-Shell Exploit</a></h3>
+                            <div class="post-tags tags">
+                                <span class="tag">exploit-dev</span>
+                                <span class="tag">wordpress</span>
+                                <span class="tag">php</span>
+                            </div>
+                            <p class="post-desc">Building a malicious WordPress plugin that spawns a reverse shell, and what the process taught me about trust boundaries in CMS platforms.</p>
+                        </article>
+                    </a>
+                    
+                    <a href="#" class="post-link link">
+                        <article class="post">
+                            <p class="post-meta">21 Oct 2026 · 5 min read</p>
+                            <h3 class="post-title"><a href="#">Segmenting a Lab with OPNsense &amp; VLANs</a></h3>
+                            <div class="post-tags tags">
+                                <span class="tag">networking</span>
+                                <span class="tag">opnsense</span>
+                                <span class="tag">homelab</span>
+                            </div>
+                            <p class="post-desc">How I carved up a VirtualBox lab into five VLANs behind an OPNsense edge router — and why segmentation is the cheapest security control you own.</p>
+                        </article>
+                    </a>
+                </div>
+            </div>
+        </section>
 
-                    <article class="post">
-                        <p class="post-meta">18 Nov 2026 · 8 min read</p>
-                        <h3 class="post-title"><a href="#">Rooting Metasploitable 2 to UID 0</a></h3>
-                        <div class="post-tags">
-                            <span class="tag">pentest</span>
-                            <span class="tag">metasploit</span>
-                            <span class="tag">linux</span>
+        <section id="projects-section">
+            <div class="container">
+                <h2>Projects</h2>
+                <div id="projects">
+                    <a href="#" class="project-link link">
+                        <div class="project">
+                            <h3 class="project-title">ELK Stack Home Lab</h3>
+                            <p class="project-description">This is a security monitoring lab I built and run on the Elastic Stack. It works as a home SIEM: obtains logs across my environment, parses and searches them, and produces a dashboard for visualisation.</p>
+                            <div class="project-tags tags">
+                                <span class="tag">Elastic Stack (ELK)</span>
+                                <span class="tag">Elasticsearch</span>
+                                <span class="tag">Logstash</span>
+                                <span class="tag">Kibana</span>
+                                <span class="tag">Security Monitoring</span>
+                            </div>
                         </div>
-                        <p class="post-desc">A full walkthrough of enumerating, exploiting, and escalating privileges on Metasploitable 2 — from the first Nmap scan to a root shell.</p>
-                    </article>
- 
-                    <article class="post">
-                        <p class="post-meta">02 Nov 2026 · 6 min read</p>
-                        <h3 class="post-title"><a href="#">Writing a Custom WordPress Reverse-Shell Exploit</a></h3>
-                        <div class="post-tags">
-                            <span class="tag">exploit-dev</span>
-                            <span class="tag">wordpress</span>
-                            <span class="tag">php</span>
+                    </a>
+                    <a href="#" class="project-link link">
+                        <div class="project">
+                            <h3 class="project-title">WannaCry Ransomware Malware Analysis</h3>
+                            <p class="project-description">A hands-on analysis of WannaCry, the ransomware behind one of the largest cyberattacks on record, using both static and dynamic techniques.</p>
+                            <div class="project-tags tags">
+                                <span class="tag">Malware Analysis</span>
+                                <span class="tag">Static Analysis</span>
+                                <span class="tag">Dynamic Analysis</span>
+                                <span class="tag">Sandboxing</span>
+                            </div>
                         </div>
-                        <p class="post-desc">Building a malicious WordPress plugin that spawns a reverse shell, and what the process taught me about trust boundaries in CMS platforms.</p>
-                    </article>
- 
-                    <article class="post">
-                        <p class="post-meta">21 Oct 2026 · 5 min read</p>
-                        <h3 class="post-title"><a href="#">Segmenting a Lab with OPNsense &amp; VLANs</a></h3>
-                        <div class="post-tags">
-                            <span class="tag">networking</span>
-                            <span class="tag">opnsense</span>
-                            <span class="tag">homelab</span>
+                    </a>
+                    <a href="#" class="project-link link">
+                        <div class="project">
+                            <h3 class="project-title">AWS Cybersecurity Training Lab</h3>
+                            <p class="project-description">This is a cloud environment I designed so that every student in the cohort gets their own isolated vulnerable machine to attack. It replaces a local VirtualBox setup that was hard to scale and hard to hand out fairly.</p>
+                            <div class="project-tags tags">
+                                <span class="tag">AWS</span>
+                                <span class="tag">Bash Scripting</span>
+                                <span class="tag">IT Cost Optimisation</span>
+                                <span class="tag">Infrastructure Management</span>
+                            </div>
                         </div>
-                        <p class="post-desc">How I carved up a VirtualBox lab into five VLANs behind an OPNsense edge router — and why segmentation is the cheapest security control you own.</p>
-                    </article>
+                    </a>
                 </div>
             </div>
         </section>
     </main>
     <footer>
-        <div class="container"></div>
+        <div class="container">
+            <div class="footer-left"><span>Built by Khahliso</span></div>
+            <div class="footer-right social-icons">
+                <a target="_blank" class="fa fa-medium"></a>
+                <a target="_blank" href="#" class="fa fa-reddit"></a>
+                <a target="_blank" href="#" class="fa fa-twitter"></a>
+                <a target="_blank" href="https://www.linkedin.com/in/khahliso-kgodumo-51742a2a5/" class="fa fa-linkedin"></a>
+            </div>
+        </div>
     </footer>
 </body>
 </html>
